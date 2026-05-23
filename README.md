@@ -20,10 +20,10 @@ Watch the application demo here:
 
 ### Automatically Assigns:
 
-    * Priority
-    * Owner
-    * Due Date
-    * Status
+ * Priority
+ * Owner
+ * Due Date
+ * Status
 
 ### Interactive Action Dashboard
 
